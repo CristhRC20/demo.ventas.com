@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Principal</title>
+  <link rel="stylesheet" href="../CSS/Principal.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">MiApp</div>
+    <ul class="nav-links">
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Ventas</a></li>
+      <li><a href="#">Inventario</a></li>
+      <li><a href="#">Compras</a></li>
+      <li><a href="#">Finanzas</a></li>
+      <li><a href="#">Gestión</a></li>
+      <li><a href="#">Salir</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <script>
+    // Script para abrir/cerrar el menú hamburguesa
+    const hamburger = document.querySelector(".hamburger");
+    const navLinks = document.querySelector(".nav-links");
+
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+      hamburger.classList.toggle("toggle");
+    });
+  </script>
+</body>
+</html>
